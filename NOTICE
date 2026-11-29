@@ -1,0 +1,17 @@
+alpamini
+Copyright 2026 Rohit Rao
+
+This repository contains the alpamini code, licensed under the Apache License 2.0 (see LICENSE).
+
+alpamini is a modification of NVIDIA Alpamayo 2 Edge (https://huggingface.co/nvidia/Alpamayo2-Edge,
+source https://github.com/NVlabs/alpamayo2-edge), developed by NVIDIA as part of the Alpamayo Open Platform.
+Alpamayo 2 Edge source code is licensed by NVIDIA under the Apache License 2.0; its model weights are released
+under the OpenMDW License Agreement, version 1.1. The alpamayo2-edge package is installed separately and is not
+redistributed here.
+
+The alpamini weights (https://huggingface.co/Rohit-R-Rao/alpamini) are distributed on the Hugging Face Hub under
+OpenMDW-1.1, not in this repository. The unchanged Alpamayo 2 Edge language model is not redistributed;
+alpamini.load() downloads it from nvidia/Alpamayo2-Edge.
+
+Training inputs were drawn from NVIDIA PhysicalAI-Autonomous-Vehicles. No dataset content (frames, poses, labels,
+or caches derived from them) is included in this repository.

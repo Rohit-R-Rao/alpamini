@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alpamini"
+version = "1.0.0"
+description = "alpamini: compressed NVIDIA Alpamayo 2 Edge, 93 ms per driving decision"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0 (code); OpenMDW-1.1 (weights)" }
+dependencies = [
+  "alpamayo2-edge @ git+https://github.com/NVlabs/alpamayo2-edge@02f55a7",
+  "safetensors>=0.4",
+  "huggingface_hub>=1.0",
+]
+
+[project.optional-dependencies]
+# CUDA graphs / flash attention: the 93 ms configuration (alpamini.load(accel=False) runs without it)
+flash = ["flash-attn==2.8.3"]
+# the PhysicalAI-AV loader used by alpamini.example / alpamini.bench
+dataset = ["physical-ai-av==0.2.0"]
+
+[tool.setuptools]
+packages = ["alpamini"]
